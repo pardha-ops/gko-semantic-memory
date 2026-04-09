@@ -1,0 +1,40 @@
+{
+  "name": "gko-semantic-memory",
+  "version": "1.0.0",
+  "description": "GatekeeperOps Semantic Failure Memory - AI-powered test failure classification using pgvector and Claude",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:headed": "npx playwright test --headed",
+    "report": "npx allure generate allure-results --clean && npx allure open",
+    "search": "npx ts-node src/query/semanticSearch.ts",
+    "simulate:regression": "npx ts-node src/query/simulateRegression.ts",
+    "simulate:resolve": "npx ts-node src/query/simulateResolve.ts"
+  },
+  "keywords": [
+    "playwright",
+    "pgvector",
+    "ai",
+    "qa",
+    "testing",
+    "supabase"
+  ],
+  "author": "GatekeeperOps",
+  "license": "MIT",
+  "devDependencies": {
+    "@playwright/test": "^1.59.1",
+    "@types/node": "^25.5.2",
+    "allure-commandline": "^2.38.1",
+    "playwright": "^1.59.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^6.0.2"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.103.0",
+    "allure-playwright": "^3.7.1",
+    "axios": "^1.15.0",
+    "dotenv": "^17.4.1",
+    "openai": "^6.34.0"
+  }
+}
